@@ -1,0 +1,110 @@
+/* Minimal custom styling for the Highspot deck. */
+
+:root {
+  --deck-bg: #0b1020;
+  --deck-card: rgba(255, 255, 255, 0.08);
+  --deck-border: rgba(255, 255, 255, 0.14);
+  --deck-muted: rgba(255, 255, 255, 0.72);
+}
+
+.reveal {
+  background: radial-gradient(1200px 700px at 20% 10%, rgba(0, 173, 181, 0.25), transparent 60%),
+    radial-gradient(900px 600px at 90% 40%, rgba(255, 221, 0, 0.10), transparent 55%),
+    var(--deck-bg);
+}
+
+.reveal .slides section {
+  text-align: left;
+}
+
+.reveal h1,
+.reveal h2,
+.reveal h3,
+.reveal h4 {
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.title-slide {
+  text-align: left !important;
+}
+
+.muted {
+  color: var(--deck-muted);
+}
+
+.tiny {
+  font-size: 0.6em;
+}
+
+.grid {
+  display: grid;
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.grid.two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grid.three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.card {
+  padding: 18px 18px 14px;
+  border-radius: 14px;
+  background: var(--deck-card);
+  border: 1px solid var(--deck-border);
+}
+
+.card h4 {
+  margin-bottom: 10px;
+}
+
+.card ul {
+  margin: 0.2em 0 0.2em 1.05em;
+}
+
+.callout {
+  margin: 14px 0 18px;
+  padding: 14px 16px;
+  border-left: 4px solid rgba(0, 173, 181, 0.9);
+  background: rgba(0, 173, 181, 0.10);
+  border-radius: 10px;
+}
+
+.stack {
+  margin-top: 20px;
+  display: grid;
+  justify-items: start;
+  gap: 10px;
+}
+
+.pill {
+  display: inline-block;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.10);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  font-size: 0.9em;
+}
+
+.pill.strong {
+  background: rgba(0, 173, 181, 0.16);
+  border-color: rgba(0, 173, 181, 0.42);
+}
+
+.arrow {
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 1.25em;
+  margin-left: 12px;
+}
+
+@media (max-width: 900px) {
+  .grid.two,
+  .grid.three {
+    grid-template-columns: 1fr;
+  }
+}
+
