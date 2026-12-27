@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Learning Lab — Sanjeev Singh</title>
+  <meta name="description" content="Measure AI adoption, design practice sessions and explore learning engineering case studies by Sanjeev Singh.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="tools.js" defer></script>
+</head>
+<body>
+  <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="chart" viewBox="0 0 24 24"><path d="M4 4v16h16M9 15v-4m5 4V5m5 10V8"/></symbol>
+    <symbol id="brief" viewBox="0 0 24 24"><path d="M5 3h11l4 4v14H5zM15 3v5h5M9 12h7m-7 4h5"/></symbol>
+    <symbol id="reset-icon" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 2 8"/></symbol>
+  </svg>
+  <header>
+    <nav aria-label="Main">
+      <a class="brand" href="#top">
+        <svg viewBox="0 0 36 36" aria-hidden="true" fill="currentColor">
+          <path d="m18 1 18 9-18 9L0 10zM0 18l5-2.5L18 22l13-6.5 5 2.5-18 9zM0 26l5-2.5L18 30l13-6.5 5 2.5-18 9z"/>
+        </svg>
+        Sanjeev Singh
+      </a>
+      <a href="#resources">Resources</a>
+      <a class="outline" href="https://sanjeev1122.netlify.app/">Portfolio <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </nav>
+  </header>
+  <main id="top">
+    <section class="intro" aria-labelledby="title">
+      <div>
+        <p class="eyebrow">AI enablement &amp; learning design</p>
+        <h1 id="title">Learning Lab<span>.</span></h1>
+        <p>Measure AI adoption and design hands-on practice for engineering teams.</p>
+      </div>
+      <img alt="" src="layers.svg" width="360" height="210">
+    </section>
+
+    <noscript>Enable JavaScript to use the tools, or explore the templates and case studies below.</noscript>
+    <div class="switcher" role="group" aria-label="Choose a tool">
+      <button aria-pressed="true" aria-controls="adoption">
+        <svg aria-hidden="true"><use href="#chart"/></svg>Adoption calculator
+      </button>
+      <button aria-pressed="false" aria-controls="practice">
+        <svg aria-hidden="true"><use href="#brief"/></svg>Practice builder
+      </button>
+    </div>
+
+    <section class="tool" id="adoption" aria-labelledby="adoption-title">
+      <div class="settings">
+        <div class="heading">
+          <h2 id="adoption-title">Team data</h2>
+          <button class="reset" id="reset"><svg aria-hidden="true"><use href="#reset-icon"/></svg>Reset example</button>
+        </div>
+        <p>Replace the sample counts with your own. Use the same definition of active use for both periods.</p>
+        <div class="counts">
+          <span></span><strong>Active users</strong><strong>Eligible users</strong>
+          <strong>Baseline</strong>
+          <input type="number" aria-label="Baseline active users" min="0" value="32" required>
+          <input type="number" aria-label="Baseline eligible users" min="1" value="80" required>
+          <strong>Follow-up</strong>
+          <input type="number" aria-label="Follow-up active users" min="0" value="52" required>
+          <input type="number" aria-label="Follow-up eligible users" min="1" value="80" required>
+        </div>
+        <p role="alert" id="error"></p>
+        <p class="privacy">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+          Your data stays in this browser.
+        </p>
+      </div>
+      <div class="result">
+        <div aria-live="polite" aria-atomic="true">
+          <h3>Change in adoption</h3>
+          <div class="change"><strong id="difference"></strong> percentage points</div>
+          <div class="bar">Baseline <b></b><span></span></div>
+          <div class="bar">Follow-up <b></b><span></span></div>
+          <p id="relative"></p>
+        </div>
+        <button class="save"><svg aria-hidden="true"><use href="#download"/></svg>Download summary</button>
+      </div>
+    </section>
+
+    <section class="tool" id="practice" aria-labelledby="practice-title" hidden>
+      <div class="settings">
+        <h2 id="practice-title">Design a session</h2>
+        <p>Choose a task, how much support to give and the time available. Use fictional inputs in an approved AI tool.</p>
+        <label>Engineering task
+          <select id="task">
+            <option value="release">Write release notes</option>
+            <option value="test">Design test cases</option>
+            <option value="handoff">Prepare a handoff</option>
+          </select>
+        </label>
+        <label>Practice format
+          <select id="format">
+            <option value="guided">Guided pair practice</option>
+            <option value="solo">Independent practice</option>
+          </select>
+        </label>
+        <label>Session length
+          <select id="minutes">
+            <option value="15">15 minutes</option>
+            <option value="30" selected>30 minutes</option>
+            <option value="45">45 minutes</option>
+          </select>
+        </label>
+      </div>
+      <div class="result">
+        <div id="plan" aria-live="polite" aria-atomic="true"></div>
+        <button class="save"><svg aria-hidden="true"><use href="#download"/></svg>Download brief</button>
+      </div>
+    </section>
+
+    <section id="resources" aria-labelledby="resources-title">
+      <h2 id="resources-title">Case studies &amp; templates</h2>
+      <div class="resources">
+        <article>
+          <h3>AI enablement</h3>
+          <p>What can certification numbers tell you about daily AI use?</p>
+          <a href="https://github.com/sanjeevsingh1122/sanjeevsingh1122.github.io/blob/main/case-studies/ai-adoption.md">Read case study <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a href="../templates/adoption-review.txt" download>Adoption review <svg aria-hidden="true"><use href="#download"/></svg></a>
+        </article>
+        <article>
+          <h3>Role-based onboarding</h3>
+          <p>How do you turn a reading list into a task a new hire can demonstrate?</p>
+          <a href="https://github.com/sanjeevsingh1122/sanjeevsingh1122.github.io/blob/main/case-studies/onboarding.md">Read case study <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a href="../templates/role-pathway.txt" download>Role pathway <svg aria-hidden="true"><use href="#download"/></svg></a>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>
+    Sanjeev Singh
+    <a href="https://github.com/sanjeevsingh1122/sanjeevsingh1122.github.io">GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a href="https://www.linkedin.com/in/sanjeev1122/">LinkedIn <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+</body>
+</html>

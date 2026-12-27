@@ -1,0 +1,34 @@
+ROLE-BASED ONBOARDING PATHWAY
+Make one copy per role and first independent task. Use fictional practice data.
+
+Role: [role]                         Reviewer: [role]
+First task: [action + deliverable + conditions]
+Ready means: [what a reviewer can see in the finished work]
+
+Sort the existing material
+Required for everyone: [mandatory items, owner and completion check]
+Needed before this task: [prerequisite and how to verify it]
+Needed only on the job: [reference link and when to consult it]
+Duplicate / outdated: [item and owner who can approve removal]
+
+Practice sequence
+1. Demonstrate: [worked example and one decision to explain aloud]
+2. Rehearse: [new example and one prompt the coach may give]
+3. Transfer: [different example to complete without coaching]
+
+Evidence rubric
+Criterion                     Evidence in the work        Rating
+[accuracy]                    [                         ] [     ]
+[role-specific judgment]      [                         ] [     ]
+[clear next action]           [                         ] [     ]
+
+Rating key: 0 = missing or incorrect; 1 = correct with help; 2 = independent.
+Proposed rule: require 2 on every essential criterion. If one falls short,
+rehearse that decision and score a fresh task instead of repeating the course.
+Local exceptions / escalation: [who decides and why]
+
+Review the pathway
+Compare similar cohorts using the same readiness rule and cost categories.
+Cost per starter = total delivery cost / number who started
+Also report: [number ready / starters], [time to readiness], [rework observed]
+Change to test: [one change]    Owner: [role]    Review date: [date]
