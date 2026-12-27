@@ -15,9 +15,8 @@ for (const button of switches) {
   });
 }
 function followLink() {
-  if (location.hash === "#practice" || location.hash === "#adoption") {
-    showTool(location.hash.slice(1));
-  }
+  const id = location.hash.slice(1);
+  if (Array.from(switches).some(button => button.getAttribute("aria-controls") === id)) showTool(id);
 }
 window.addEventListener("hashchange", followLink);
 followLink();
