@@ -4,9 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Learning Lab — Sanjeev Singh</title>
-  <meta name="description" content="Measure AI adoption, design practice sessions and explore learning engineering case studies by Sanjeev Singh.">
+  <meta name="description" content="Free L&D tools and editable templates by Sanjeev Singh. Assess training needs, write learning objectives, plan workshops and estimate ROI.">
   <link rel="stylesheet" href="styles.css">
   <script src="tools.js" defer></script>
+  <script src="learning.js" defer></script>
 </head>
 <body>
   <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -15,6 +16,11 @@
     <symbol id="chart" viewBox="0 0 24 24"><path d="M4 4v16h16M9 15v-4m5 4V5m5 10V8"/></symbol>
     <symbol id="brief" viewBox="0 0 24 24"><path d="M5 3h11l4 4v14H5zM15 3v5h5M9 12h7m-7 4h5"/></symbol>
     <symbol id="reset-icon" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 2 8"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6m-14-11 2 2 4-4"/></symbol>
+    <symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="trend" viewBox="0 0 24 24"><path d="m2 17 7-7 4 4 9-9m-7 0h7v7"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><rect x="1" y="4" width="22" height="16" rx="5" stroke="none" fill="#e31018"/><path d="m10 8 6 4-6 4z" stroke="none" fill="white"/></symbol>
   </svg>
   <header>
     <nav aria-label="Main">
@@ -24,31 +30,192 @@
         </svg>
         Sanjeev Singh
       </a>
-      <a href="#resources">Resources</a>
+      <a href="#resources">Templates</a>
+      <a href="https://www.youtube.com/@privatejobpro"><svg aria-hidden="true"><use href="#play"/></svg>YouTube</a>
       <a class="outline" href="https://sanjeev1122.netlify.app/">Portfolio <svg aria-hidden="true"><use href="#arrow"/></svg></a>
     </nav>
   </header>
   <main id="top">
     <section class="intro" aria-labelledby="title">
       <div>
-        <p class="eyebrow">AI enablement &amp; learning design</p>
+        <p class="eyebrow">Learning &amp; development toolkit</p>
         <h1 id="title">Learning Lab<span>.</span></h1>
-        <p>Measure AI adoption and design hands-on practice for engineering teams.</p>
+        <p>Free tools and editable templates to plan training, build skills and measure results. No sign-up needed.</p>
       </div>
       <img alt="" src="layers.svg" width="360" height="210">
     </section>
 
-    <noscript>Enable JavaScript to use the tools, or explore the templates and case studies below.</noscript>
+    <noscript>Enable JavaScript to use the tools, or <a href="#resources">get the templates below</a>.</noscript>
     <div class="switcher" role="group" aria-label="Choose a tool">
-      <button aria-pressed="true" aria-controls="adoption">
-        <svg aria-hidden="true"><use href="#chart"/></svg>Adoption calculator
+      <button aria-pressed="true" aria-controls="needs">
+        <svg aria-hidden="true"><use href="#search"/></svg>Needs check
+      </button>
+      <button aria-pressed="false" aria-controls="objective">
+        <svg aria-hidden="true"><use href="#target"/></svg>Objectives
+      </button>
+      <button aria-pressed="false" aria-controls="agenda">
+        <svg aria-hidden="true"><use href="#clock"/></svg>Workshop plan
       </button>
       <button aria-pressed="false" aria-controls="practice">
-        <svg aria-hidden="true"><use href="#brief"/></svg>Practice builder
+        <svg aria-hidden="true"><use href="#brief"/></svg>AI practice
+      </button>
+      <button aria-pressed="false" aria-controls="adoption">
+        <svg aria-hidden="true"><use href="#chart"/></svg>AI adoption
+      </button>
+      <button aria-pressed="false" aria-controls="roi">
+        <svg aria-hidden="true"><use href="#trend"/></svg>Training ROI
       </button>
     </div>
 
-    <section class="tool" id="adoption" aria-labelledby="adoption-title">
+    <section class="tool" id="needs" aria-labelledby="needs-title">
+      <div class="settings">
+        <h2 id="needs-title">Is training the answer?</h2>
+        <p>Think of one task. Replace the sample answers with what you’ve observed on the job.</p>
+        <label>Is the expected result clear?
+          <select id="standard">
+            <option value="yes">Yes, we agree</option>
+            <option value="no">No, opinions differ</option>
+            <option value="unknown">Not checked yet</option>
+          </select>
+        </label>
+        <label>Can people do it without help in a realistic trial?
+          <select id="ability">
+            <option value="no">No, they miss steps</option>
+            <option value="yes">Yes, independently</option>
+            <option value="unknown">No trial observed</option>
+          </select>
+        </label>
+        <label>Do they have the time, tools and access at work?
+          <select id="access">
+            <option value="yes">Yes, all essentials</option>
+            <option value="no">No, something is missing</option>
+            <option value="unknown">Not checked yet</option>
+          </select>
+        </label>
+        <label>Do managers reinforce the expected behavior?
+          <select id="support">
+            <option value="yes">Yes, with feedback</option>
+            <option value="no">No, priorities conflict</option>
+            <option value="unknown">I’m not sure</option>
+          </select>
+        </label>
+      </div>
+      <div class="result">
+        <div aria-live="polite">
+          <p class="eyebrow">Suggested next step</p>
+          <h3 class="headline"></h3>
+          <p class="rationale"></p>
+          <ol></ol>
+        </div>
+        <button class="save"><svg aria-hidden="true"><use href="#download"/></svg>Download action plan</button>
+      </div>
+    </section>
+
+    <section class="tool" id="objective" aria-labelledby="objective-title" hidden>
+      <div class="settings">
+        <h2 id="objective-title">Write a learning objective</h2>
+        <p>Choose a starting point, then edit the example. Describe an action you can see or hear.</p>
+        <label>Example
+          <select id="example">
+            <option value="service">Customer service</option>
+            <option value="manager">Manager coaching</option>
+            <option value="data">Data literacy</option>
+            <option value="custom">Start blank</option>
+          </select>
+        </label>
+        <label>Who will perform the task?
+          <input id="audience" maxlength="100" placeholder="e.g. New support agents" required>
+        </label>
+        <label>Action and task
+          <textarea id="action" rows="2" maxlength="180" placeholder="e.g. classify incoming tickets" required></textarea>
+        </label>
+        <label>Conditions or resources
+          <textarea id="condition" rows="2" maxlength="180" placeholder="e.g. using the priority guide" required></textarea>
+        </label>
+        <label>What counts as success?
+          <textarea id="criterion" rows="2" maxlength="180" placeholder="e.g. at least 9 of 10 correct" required></textarea>
+        </label>
+      </div>
+      <div class="result">
+        <div aria-live="polite">
+          <p class="eyebrow">Learning objective</p>
+          <h3 class="headline"></h3>
+          <p class="hint"></p>
+          <h3>Assessment checklist</h3>
+          <ul></ul>
+        </div>
+        <button class="save"><svg aria-hidden="true"><use href="#download"/></svg>Download objective &amp; checklist</button>
+      </div>
+    </section>
+
+    <section class="tool" id="agenda" aria-labelledby="agenda-title" hidden>
+      <div class="settings">
+        <h2 id="agenda-title">Plan a workshop</h2>
+        <p>Enter your topic and available time. The agenda includes facilitator instructions and breaks.</p>
+        <label>Topic
+          <input id="topic" value="Giving actionable feedback" maxlength="140" required>
+        </label>
+        <label>Session goal
+          <select id="goal">
+            <option value="skill">Practice a skill</option>
+            <option value="concept">Explain a concept</option>
+            <option value="decision">Solve a team problem</option>
+          </select>
+        </label>
+        <div class="pair">
+          <label>Start time (local)<input type="time" id="start" value="10:00" required></label>
+          <label>Minutes (15–240)<input type="number" id="duration" min="15" max="240" value="60" required></label>
+        </div>
+        <label>Setting
+          <select id="setting">
+            <option value="room">In person</option>
+            <option value="remote">Virtual</option>
+          </select>
+        </label>
+      </div>
+      <div class="result">
+        <div aria-live="polite">
+          <p class="eyebrow">Facilitator agenda</p>
+          <h3 class="headline"></h3>
+          <div class="schedule"></div>
+        </div>
+        <button class="save"><svg aria-hidden="true"><use href="#download"/></svg>Download facilitator guide</button>
+      </div>
+    </section>
+
+    <section class="tool" id="roi" aria-labelledby="roi-title" hidden>
+      <div class="settings">
+        <h2 id="roi-title">Estimate training ROI</h2>
+        <p>Model the value of time saved. Include design, delivery, tools and learner time in the total cost.</p>
+        <div class="pair">
+          <label>Currency
+            <select id="currency">
+              <option>INR</option><option>USD</option><option>EUR</option><option>GBP</option><option>AUD</option><option>CAD</option>
+            </select>
+          </label>
+          <label>Total cost<input type="number" id="cost" min="0.01" max="1000000000000" step="0.01" value="80000" required></label>
+          <label>Learners<input type="number" id="learners" min="1" max="10000000" value="40" required></label>
+          <label>Value per hour<input type="number" id="hourly" min="0" max="10000000" step="0.01" value="500" required></label>
+          <label>Months (1–60)<input type="number" id="months" min="1" max="60" value="6" required></label>
+          <label>Training share (%)<input type="number" id="share" min="0" max="100" step="0.1" value="50" required></label>
+        </div>
+        <label>Hours saved per learner each month
+          <input type="number" id="hours" min="0" max="744" step="0.01" value="2" required>
+        </label>
+        <p class="note">Training share is the portion of time saved you credit to training rather than other changes.</p>
+      </div>
+      <div class="result">
+        <div aria-live="polite">
+          <p class="eyebrow">Estimated return</p>
+          <div class="change"><strong></strong></div>
+          <dl></dl>
+          <p class="note">ROI = (attributed benefit − cost) ÷ cost × 100. Time saved is potential capacity, not guaranteed cash savings. Currency changes the label only.</p>
+        </div>
+        <button class="save"><svg aria-hidden="true"><use href="#download"/></svg>Download estimate</button>
+      </div>
+    </section>
+
+    <section class="tool" id="adoption" aria-labelledby="adoption-title" hidden>
       <div class="settings">
         <div class="heading">
           <h2 id="adoption-title">Team data</h2>
@@ -113,26 +280,69 @@
       </div>
     </section>
 
+    <aside class="channel" aria-label="YouTube channel">
+      <svg aria-hidden="true"><use href="#play"/></svg>
+      <div>
+        <h2>Learn with me on YouTube</h2>
+        <p>Visit Private Job Pro for my free beginner series, <em>L&amp;D from Scratch</em> and <em>AI from Scratch</em>.</p>
+      </div>
+      <a class="outline" href="https://www.youtube.com/@privatejobpro">Visit my channel <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </aside>
+
     <section id="resources" aria-labelledby="resources-title">
-      <h2 id="resources-title">Case studies &amp; templates</h2>
+      <h2 id="resources-title">Editable templates</h2>
+      <p>Download a file, replace the examples and adapt it for your team.</p>
+      <div class="library">
+        <a href="../templates/needs-interview.docx" download>
+          <span>DOCX</span><div>Training needs interview<small>Turn a course request into a performance question.</small></div>
+          <svg aria-hidden="true"><use href="#download"/></svg>
+        </a>
+        <a href="../templates/skills-matrix.xlsx" download>
+          <span>XLSX</span><div>Skills gap matrix<small>Compare current and target skill levels.</small></div>
+          <svg aria-hidden="true"><use href="#download"/></svg>
+        </a>
+        <a href="../templates/training-budget.xlsx" download>
+          <span>XLSX</span><div>Training budget<small>Plan program costs before estimating ROI.</small></div>
+          <svg aria-hidden="true"><use href="#download"/></svg>
+        </a>
+        <a href="../templates/storyboard.docx" download>
+          <span>DOCX</span><div>Learning storyboard<small>Plan what learners see, do and hear.</small></div>
+          <svg aria-hidden="true"><use href="#download"/></svg>
+        </a>
+        <a href="../templates/evaluation-survey.docx" download>
+          <span>DOCX</span><div>Training evaluation survey<small>Collect specific feedback after a session.</small></div>
+          <svg aria-hidden="true"><use href="#download"/></svg>
+        </a>
+        <a href="../templates/transfer-check-in.docx" download>
+          <span>DOCX</span><div>Manager check-in<small>Check how a new skill is being used at work.</small></div>
+          <svg aria-hidden="true"><use href="#download"/></svg>
+        </a>
+        <a href="../templates/role-pathway.txt" download>
+          <span>TXT</span><div>Role-based onboarding<small>Define a first task and score independent work.</small></div>
+          <svg aria-hidden="true"><use href="#download"/></svg>
+        </a>
+        <a href="../templates/adoption-review.txt" download>
+          <span>TXT</span><div>AI adoption review<small>Track quality alongside changes in usage.</small></div>
+          <svg aria-hidden="true"><use href="#download"/></svg>
+        </a>
+      </div>
+      <h2>Case studies</h2>
       <div class="resources">
         <article>
           <h3>AI enablement</h3>
           <p>What can certification numbers tell you about daily AI use?</p>
           <a href="https://github.com/sanjeevsingh1122/sanjeevsingh1122.github.io/blob/main/case-studies/ai-adoption.md">Read case study <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-          <a href="../templates/adoption-review.txt" download>Adoption review <svg aria-hidden="true"><use href="#download"/></svg></a>
         </article>
         <article>
           <h3>Role-based onboarding</h3>
           <p>How do you turn a reading list into a task a new hire can demonstrate?</p>
           <a href="https://github.com/sanjeevsingh1122/sanjeevsingh1122.github.io/blob/main/case-studies/onboarding.md">Read case study <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-          <a href="../templates/role-pathway.txt" download>Role pathway <svg aria-hidden="true"><use href="#download"/></svg></a>
         </article>
       </div>
     </section>
   </main>
   <footer>
-    Sanjeev Singh
+    <a class="author" href="https://sanjeev1122.netlify.app/">Sanjeev Singh</a>
     <a href="https://github.com/sanjeevsingh1122/sanjeevsingh1122.github.io">GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a>
     <a href="https://www.linkedin.com/in/sanjeev1122/">LinkedIn <svg aria-hidden="true"><use href="#arrow"/></svg></a>
   </footer>
