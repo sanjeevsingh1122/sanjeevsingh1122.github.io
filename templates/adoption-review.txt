@@ -1,0 +1,33 @@
+AI ADOPTION REVIEW
+Use aggregate counts only. Replace the bracketed prompts before sharing.
+
+Decision
+What will we do differently based on this review? [decision and owner]
+Which task do we want people to perform better? [observable behavior]
+
+Counting rules
+Eligible user = [who had access and an opportunity to do the task]
+Active user = [specific action in an approved tool; count each person once]
+Source = [report owner, coverage and known gaps]
+
+Comparison                         Baseline          Follow-up
+Start / end dates                  [          ]      [          ]
+Unique active users                [          ]      [          ]
+Eligible users                     [          ]      [          ]
+Adoption (100 × active / eligible) [         %]      [         %]
+
+Absolute change: [follow-up % minus baseline %] percentage points
+Relative change: [100 × absolute change / baseline %] % (N/A if baseline is 0%)
+What changed in access, team mix or workload? [notes]
+Are the windows equal in length and comparable? [yes/no and why]
+
+Quality check
+Sample: [how work was selected, count reviewed, same selection rule both times]
+Criterion: [for example, every release claim is supported by the source notes]
+Baseline: [passed / reviewed]    Follow-up: [passed / reviewed]
+Other plausible explanations for the change: [notes]
+
+Next decision
+If use increases but quality falls, [practice or safeguard to change].
+If quality holds but use stays low, [access or workflow barrier to investigate].
+Owner: [role]    Next review: [date]    Evidence to bring: [artifact]
